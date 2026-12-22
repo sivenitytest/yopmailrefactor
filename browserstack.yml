@@ -1,0 +1,18 @@
+# BrowserStack Java SDK config (non-secret). Credentials: BROWSERSTACK_USERNAME / BROWSERSTACK_ACCESS_KEY
+# (copy .env.example → .env and source before Gradle). See RUNBOOK.md §4.6.
+
+app: bs://465b4923b323cc8bb03c792fdd65ca89d565793b
+platforms:
+  - platformName: android
+    platformVersion: "17.0"
+    deviceName: Google Pixel 9
+  - platformName: android
+    platformVersion: "14.0"
+    deviceName: Google Pixel 8 Pro
+  - platformName: android
+    platformVersion: "13.0"
+    deviceName: OnePlus 11R
+buildIdentifier: Week4 Android Smoke
+otherApps: ["bs://465b4923b323cc8bb03c792fdd65ca89d565793b"]
+projectName: "DigitalQE Android Demo"
+buildName: "Test BrowserStack Smoke"

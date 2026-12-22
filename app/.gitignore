@@ -1,0 +1,20 @@
+# Android / build binaries (use BrowserStack bs:// or internal artifact store)
+/build
+
+*.apk
+*.aab
+*.apks
+Tst_debug-3.apk
+
+# Test artifacts (optional but recommended)
+allure-results/
+app/allure-results/
+reports/
+
+# Local / IDE noise (optional — add if not already tracked)
+.gradle/
+build/
+app/build/
+local.properties
+.DS_Store
+

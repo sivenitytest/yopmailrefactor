@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Automation Suite">
+    <test name="Sanity Tests">
+        <groups>
+            <run>
+                <include name="sanity"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.example.loyalty_andriod_automation.tests.LoginTest"/>
+            <class name="com.example.loyalty_andriod_automation.tests.SignInTest"/>
+            <class name="com.example.loyalty_andriod_automation.tests.JoinTest"/>
+        </classes>
+    </test>
+
+    <test name="Regression Tests">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.example.loyalty_andriod_automation.tests.JoinTest"/>
+            <class name="com.example.loyalty_andriod_automation.tests.Login_Account_Promotionoffers_Test"/>
+            <class name="com.example.loyalty_andriod_automation.tests.Book_Room_Test"/>
+            <class name="com.example.loyalty_andriod_automation.tests.GuestBookTest"/>
+            <class name="com.example.loyalty_andriod_automation.tests.TripsGuestBookingViaSignInTest"/>
+            <class name="com.example.loyalty_andriod_automation.tests.TripsGuestBookingViaJoinInTest"/>
+            <class name="com.example.loyalty_andriod_automation.tests.EnhancedSecurityTest"/>
+            <class name="com.example.loyalty_andriod_automation.tests.EnhancedSecurityTestUpdated"/>
+            <class name="com.example.loyalty_andriod_automation.tests.ResetPasswordTest"/>
+        </classes>
+    </test>
+</suite>

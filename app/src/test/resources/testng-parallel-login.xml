@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+  Run LoginTest on two emulators in parallel.
+  Update deviceUdid values to match: adb devices
+  Each device needs a unique systemPort (UiAutomator2).
+-->
+<suite name="Parallel Login Suite" parallel="tests" thread-count="2">
+    <test name="LoginTest - Emulator 1">
+        <parameter name="deviceUdid" value="emulator-5554"/>
+        <parameter name="systemPort" value="8200"/>
+        <classes>
+            <class name="com.example.loyalty_andriod_automation.tests.LoginTest"/>
+        </classes>
+    </test>
+    <test name="LoginTest - Emulator 2">
+        <parameter name="deviceUdid" value="emulator-5556"/>
+        <parameter name="systemPort" value="8201"/>
+        <classes>
+            <class name="com.example.loyalty_andriod_automation.tests.LoginTest"/>
+        </classes>
+    </test>
+</suite>

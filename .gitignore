@@ -1,0 +1,24 @@
+# Android binaries — use BrowserStack bs:// or install via adb outside the repo
+*.apk
+*.aab
+*.apks
+Tst_debug-3.apk
+
+# Test / report artifacts
+allure-results/
+app/allure-results/
+reports/
+app/build/screenshots/
+
+# Gradle / build output
+.gradle/
+build/
+app/build/
+**/build/
+
+# Local secrets & IDE
+local.properties
+.env
+browserstack.local.yml
+.DS_Store
+.idea/

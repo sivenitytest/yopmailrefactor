@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+  Run the same test on multiple BrowserStack devices in parallel.
+  Requires App Automate parallel slots on your BrowserStack plan.
+
+  Run:
+    ./gradlew :app:test -Psuite=src/test/resources/testng-parallel-browserstack.xml -Dbrowserstack.sdk=true
+-->
+<suite name="BrowserStack Parallel Suite" parallel="tests" thread-count="3">
+    <test name="LoginTest - Pixel 8 Pro">
+        <parameter name="bsDeviceName" value="Google Pixel 8 Pro"/>
+        <parameter name="bsOsVersion" value="14.0"/>
+        <parameter name="bsSessionName" value="Login - Pixel 8 Pro"/>
+        <classes>
+            <class name="com.example.loyalty_andriod_automation.tests.SetupValidationTest"/>
+        </classes>
+    </test>
+    <test name="LoginTest - Pixel 9">
+        <parameter name="bsDeviceName" value="Google Pixel 9"/>
+        <parameter name="bsOsVersion" value="17.0"/>
+        <parameter name="bsSessionName" value="Login - Pixel 9"/>
+        <classes>
+            <class name="com.example.loyalty_andriod_automation.tests.SetupValidationTest"/>
+        </classes>
+    </test>
+    <test name="LoginTest - OnePlus 11R">
+        <parameter name="bsDeviceName" value="OnePlus 11R"/>
+        <parameter name="bsOsVersion" value="13.0"/>
+        <parameter name="bsSessionName" value="Login - OnePlus 11R"/>
+        <classes>
+            <class name="com.example.loyalty_andriod_automation.tests.SetupValidationTest"/>
+        </classes>
+    </test>
+</suite>
